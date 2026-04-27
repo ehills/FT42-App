@@ -1,0 +1,32 @@
+[
+  {
+    "id": "germany",
+    "name": "Germany",
+    "description": "German forces."
+  },
+  {
+    "id": "usa",
+    "name": "United States",
+    "description": "United States Armed Forces."
+  },
+  {
+    "id": "uk",
+    "name": "Great Britain",
+    "description": "British Armed Forces."
+  },
+  {
+    "id": "russia",
+    "name": "Russia",
+    "description": "Soviet Red Army."
+  },
+  {
+    "id": "japan",
+    "name": "Japan",
+    "description": "Imperial Japanese Army."
+  },
+  {
+    "id": "finland",
+    "name": "Finland",
+    "description": "Finnish Defence Forces."
+  }
+]

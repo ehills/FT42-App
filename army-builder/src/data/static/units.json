@@ -1,0 +1,162 @@
+[
+  {
+    "id": "sq_rifle",
+    "name": "Rifle Squad",
+    "type": "Infantry",
+    "category": "Squad",
+    "baseMunitions": 6,
+    "composition": "SL, LMG, 2x SMG, 4x Rifle",
+    "costs": { "conscript": 212, "trained": 250, "experienced": 296, "veteran": 337 }
+  },
+  {
+    "id": "sq_assault",
+    "name": "Assault Squad",
+    "type": "Infantry",
+    "category": "Squad",
+    "baseMunitions": 6,
+    "composition": "SL, 4x SMG",
+    "costs": { "conscript": 175, "trained": 205, "experienced": 240, "veteran": 275 }
+  },
+  {
+    "id": "sq_gun",
+    "name": "Gun Squad",
+    "type": "Infantry",
+    "category": "Squad",
+    "baseMunitions": 6,
+    "composition": "SL, 2x LMG, 3x Rifle",
+    "costs": { "conscript": 209, "trained": 243, "experienced": 284, "veteran": 319 }
+  },
+  {
+    "id": "sq_recon",
+    "name": "Recon Squad",
+    "type": "Infantry",
+    "category": "Squad",
+    "baseMunitions": 6,
+    "composition": "SL, LMG, Rifle",
+    "costs": { "conscript": 154, "trained": 171, "experienced": 191, "veteran": 209 }
+  },
+  {
+    "id": "ast_mmg",
+    "name": "MMG Team",
+    "type": "Asset",
+    "category": "AssetTeam",
+    "baseMunitions": 4,
+    "composition": "MMG Crew",
+    "crewSize": 2,
+    "costs": { "conscript": 41, "trained": 55, "experienced": 69, "veteran": 81 }
+  },
+  {
+    "id": "ast_hmg",
+    "name": "HMG Team",
+    "type": "Asset",
+    "category": "AssetTeam",
+    "baseMunitions": 4,
+    "composition": "HMG Crew",
+    "crewSize": 2,
+    "costs": { "conscript": 47, "trained": 62, "experienced": 78, "veteran": 92 }
+  },
+  {
+    "id": "ast_sniper",
+    "name": "Sniper",
+    "type": "Asset",
+    "category": "AssetTeam",
+    "baseMunitions": 4,
+    "composition": "Sniper",
+    "crewSize": 1,
+    "costs": { "conscript": 48, "trained": 51, "experienced": 55, "veteran": 60 }
+  },
+  {
+    "id": "ast_manpat",
+    "name": "MANPAT Team",
+    "type": "Asset",
+    "category": "AssetTeam",
+    "baseMunitions": 4,
+    "composition": "MANPAT Crew",
+    "crewSize": 2,
+    "costs": { "conscript": 52, "trained": 58, "experienced": 66, "veteran": 72 }
+  },
+  {
+    "id": "ast_mortar",
+    "name": "Mortar Team",
+    "type": "Asset",
+    "category": "AssetTeam",
+    "baseMunitions": 4,
+    "composition": "Mortar Crew",
+    "crewSize": 2,
+    "costs": { "conscript": 73, "trained": 88, "experienced": 103, "veteran": 118 }
+  },
+  {
+    "id": "ast_flame",
+    "name": "Flame Thrower",
+    "type": "Asset",
+    "category": "AssetTeam",
+    "baseMunitions": 4,
+    "composition": "Flame Thrower Crew",
+    "crewSize": 2,
+    "costs": { "conscript": 55, "trained": 65, "experienced": 75, "veteran": 85 }
+  },
+  {
+    "id": "tk_tiger",
+    "name": "Tiger",
+    "type": "Vehicle",
+    "category": "Tank",
+    "baseMunitions": 0,
+    "composition": "Crewed Tank",
+    "nationId": "germany",
+    "weightClass": "Heavy",
+    "frontAv": 10,
+    "sideAv": 8,
+    "rearAv": 5,
+    "costs": { "conscript": 870, "trained": 870, "experienced": 1000, "veteran": 1196 }
+  },
+  {
+    "id": "tk_sherman",
+    "name": "M4A2 Sherman",
+    "type": "Vehicle",
+    "category": "Tank",
+    "baseMunitions": 0,
+    "composition": "Crewed Tank",
+    "nationId": "usa",
+    "weightClass": "Medium",
+    "frontAv": 6,
+    "sideAv": 4,
+    "rearAv": 3,
+    "costs": { "conscript": 375, "trained": 375, "experienced": 450, "veteran": 535 }
+  },
+  {
+    "id": "tr_jeep",
+    "name": "Jeep",
+    "type": "Vehicle",
+    "category": "Transport",
+    "baseMunitions": 0,
+    "composition": "Un-crewed Vehicle",
+    "movementPerAp": 8,
+    "transportCapacity": 5,
+    "frontAv": 0,
+    "costs": { "conscript": 16, "trained": 16, "experienced": 16, "veteran": 16 }
+  },
+  {
+    "id": "tr_truck",
+    "name": "Truck",
+    "type": "Vehicle",
+    "category": "Transport",
+    "baseMunitions": 0,
+    "composition": "Un-crewed Vehicle",
+    "movementPerAp": 7,
+    "transportCapacity": 20,
+    "frontAv": 0,
+    "costs": { "conscript": 34, "trained": 34, "experienced": 34, "veteran": 34 }
+  },
+  {
+    "id": "tr_halftrack",
+    "name": "Half Track",
+    "type": "Vehicle",
+    "category": "Transport",
+    "baseMunitions": 0,
+    "composition": "Un-crewed Vehicle",
+    "movementPerAp": 7,
+    "transportCapacity": 10,
+    "frontAv": 2,
+    "costs": { "conscript": 89, "trained": 89, "experienced": 89, "veteran": 89 }
+  }
+]

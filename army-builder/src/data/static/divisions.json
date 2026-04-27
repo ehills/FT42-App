@@ -1,0 +1,42 @@
+[
+  {
+    "id": "infantry",
+    "name": "Infantry",
+    "maxSfSquads": 2,
+    "allowTrackedTanks": false,
+    "mustTakeTransport": false,
+    "allowInfantry": true,
+    "allowVehicles": true,
+    "description": "Flexible regarding foot soldiers but lacks tracked heavy armor. Unlimited standard and asset squads."
+  },
+  {
+    "id": "mechanised",
+    "name": "Mechanised",
+    "maxSfSquads": 2,
+    "allowTrackedTanks": true,
+    "mustTakeTransport": true,
+    "allowInfantry": true,
+    "allowVehicles": true,
+    "description": "Built around speed. Every squad must be assigned at least one vehicle. Only Light tanks permitted."
+  },
+  {
+    "id": "armour",
+    "name": "Armour",
+    "maxSfSquads": 0,
+    "allowTrackedTanks": true,
+    "mustTakeTransport": false,
+    "allowInfantry": false,
+    "allowVehicles": true,
+    "description": "Prohibits all standard infantry and asset squads, focusing entirely on tanks."
+  },
+  {
+    "id": "airbourne",
+    "name": "Airbourne",
+    "maxSfSquads": 3,
+    "allowTrackedTanks": false,
+    "mustTakeTransport": false,
+    "allowInfantry": true,
+    "allowVehicles": false,
+    "description": "Prohibits vehicles. Allows up to 3 Special Forces squads and Para Drop deployment."
+  }
+]
